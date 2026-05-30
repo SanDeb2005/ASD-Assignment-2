@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-blue-700 text-white p-5 shadow-lg">
+        <h1 class="text-4xl font-bold text-center">
+            Student Registration Form
+        </h1>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="bg-green-500 p-4">
+        <ul class="flex justify-center gap-8 text-blue-700 font-semibold">
+            <li><a href="index1.html" class="hover:text-yellow-300">Home</a></li>
+            <li><a href="register.html" class="hover:text-yellow-300">Register</a></li>
+            <li><a href="students.html" class="hover:text-yellow-300">Student Table</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="flex-grow flex justify-center items-center p-8">
+
+        <section class="bg-white w-full max-w-3xl p-10 rounded-2xl shadow-xl">
+
+            <form action="success.html">
+
+                <div class="grid md:grid-cols-2 gap-6">
+
+                    <!-- NAME -->
+                    <div>
+                        <label class="block text-lg font-semibold m-2">
+                            Full Name:
+                        </label>
+                        <br>
+                        <input type="text" required
+                       placeholder="Enter your name"
+                       class="w-full border-2 border-black rounded-lg p-2">
+                    </div>
+                     
+                    <!-- EMAIL -->
+                    <div>
+                        <label class="block text-lg font-semibold m-2">
+                            Email:
+                        </label>
+                        <br>
+                        <input type="email" required
+                               placeholder="Enter your email"
+                               class="w-full border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-green-600">
+                    </div>
+
+                    <!-- PHONE -->
+                    <div>
+                        <label class="block text-lg font-semibold m-2">
+                            Phone Number
+                        </label><br>
+                        <input type="tel" required
+                               placeholder="Enter phone number"
+                               class="w-full border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-green-600">
+                    </div>
+
+                    <!-- AGE -->
+                    <div>
+                        <label class="block text-lg font-semibold m-2">
+                            Age
+                        </label><br>
+                        <input type="number" required
+                               placeholder="Enter age"
+                               class="w-[100px] border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-green-600">
+                    </div>
+
+                    <!-- GENDER -->
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">
+                            Gender
+                        </label><br>
+
+                        <div class="flex gap-4 m-3">
+                            <label>
+                                <input type="radio" name="gender"> Male
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender"> Female
+                            </label>
+                             <label>
+                                <input type="radio" name="gender"> Others
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- COURSE -->
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">
+                            Course
+                        </label><br>
+
+                        <select class="w-full border-2 border-black-300 rounded-lg p-3 focus:outline-none focus:border-green-600">
+                            <option>BCA</option>
+                            <option>BSc Computer Science</option>
+                            <option>BTech</option>
+                            <option>MCA</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- ADDRESS -->
+                <div class="mt-6">
+                    <label class="block text-lg font-semibold mb-2">
+                        Address
+                    </label><br>
+
+                    <textarea required rows="2" cols="20"
+                              placeholder="Enter address"
+                              class="w-full border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-green-600"></textarea>
+                </div>
+
+                <!-- HOBBIES -->
+                <div class="mt-6">
+                    <label class="block text-lg font-semibold mb-2">
+                        Hobbies
+                    </label>
+
+                    <div class="flex flex-wrap gap-5">
+                        <label><input type="checkbox"> Coding</label>
+                        <label><input type="checkbox"> Reading</label>
+                        <label><input type="checkbox"> Gaming</label>
+                        <label><input type="checkbox"> Music</label>
+                    </div>
+                </div>
+                <br>
+               <div class="mt-8 flex justify-center">
+    <button type="submit"
+        class="bg-blue-600 hover:bg-blue-800 text-white px-5 py-5 rounded-lg text-lg font-bold shadow-md">
+        Submit
+    </button>
+</div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+ 
+
+</body>
+</html>
